@@ -1,3 +1,4 @@
+<img width="1453" height="877" alt="Screenshot 2026-12-18 194038" src="https://github.com/user-attachments/assets/5c559bf6-c74c-42d9-9648-735383cf14d7" />
 # 3D-Dungeon-Vault
 
 3D dungeon vault game built with Python and OpenGL/GLUT: collect relics, unlock the portal, stun or evade patrolling sentinels, and clear all 3 stages.
